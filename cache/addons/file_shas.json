@@ -66,13 +66,13 @@
   "vlc/CHANGELOG.md": "351c3d39a72afded72ed49b7370bc364dc6f9acceb5bb25854d35f9776a13f2a",
   "vlc/DOCS.md": "8d7f8907c0952fe34280ba987e5a953e3d11367a1e75b6ba7d5c12fe6d684969",
   "vlc/README.md": "96a6ca68bf775ee0cae3411e69cc5aad2bacb6752a4a9f59cc6d2fdede64439c",
-  "voice_support/CHANGELOG.md": "61dd3b5f0904d5a3044cf8577b4bc4475df9a32a911a31d17ffb9624679d3641",
+  "voice_support/CHANGELOG.md": "fc13667cda7bc83ba579548e88a1f5389eb803a1addc84987340d75f6439705f",
   "voice_support/DOCS.md": "6a2eb868ca8e9e6e3df8bb9715cc11804181c2ea321ea32e1d4b038bda720555",
   "voice_support/README.md": "6a2eb868ca8e9e6e3df8bb9715cc11804181c2ea321ea32e1d4b038bda720555",
-  "whisper/CHANGELOG.md": "fe5d2a235e065c8cb7ac8637a8dd453cd805a18be219f778aef4018026153651",
-  "whisper/DOCS.md": "e45fec4f9e4d19e68bbbe8296b8a2efd1934e9088ef07c1a298156563c3f5a8b",
+  "whisper/CHANGELOG.md": "54fd5cf5a1dadc150b3cc87ab628cc7f1293c0157559517043a181b7fe0f80c2",
+  "whisper/DOCS.md": "fa3ceb7768b8a1458f5a047642a5843d7d293b0c6f444c861669ec13c0090c11",
   "whisper/README.md": "1c53233c76118f066387321ae62e56b89b3beae70d306220f7f251226813e16b",
-  "zwave_js/CHANGELOG.md": "1e1c470a207db0ffdfc13ab3a679b10b1909d5d8340f2384527f1dad3e675c33",
+  "zwave_js/CHANGELOG.md": "cbf680e5a10e12422bedfcb150a18fb319114726367893e8cc0047d29f9d3f4b",
   "zwave_js/DOCS.md": "52a52f8c0d7170ee9db6dcc1a7a11672fbf53b34d5dcab6cf7982c4674bf1e57",
   "zwave_js/README.md": "ebcc3d067daf00a6c174320d488d98b9f72bdd10119076d80d561e183a341fbb"
 }
