@@ -2,12 +2,12 @@
   "README.md": "26dc2f35420ecb9ec910e02f58041caf4fb14fe7b098e7258fa493c0f2219d9f",
   "local_audio/CHANGELOG.md": "bcb13cdb8b361c406bc54e1a23b9627672ec28a1a5a32ab26c0e934c27ae92fe",
   "local_audio/README.md": "87836539b6b9c7bd1ade38abda308453e0a569ad5465d5c188567ed7e9b9ac2c",
-  "music_assistant/CHANGELOG.md": "67b5f8f5509d65fbfcb06f3f1c13e6eafc8e7d1c019a78b957b58d2c89377399",
+  "music_assistant/CHANGELOG.md": "97c19e2bc698b3b4aae34bd1e5ed666805faaa9a8a5aba8241236ab09cf00eda",
   "music_assistant/README.md": "fff9958b4746ccde0e9cc07bae94a736d24178daa56ce849ae21e77e5f8beb74",
-  "music_assistant_beta/CHANGELOG.md": "dc73ca28b9dbdc61d2ebd3bdb03f381898c3a584ad34318944be4942e57fc4ac",
+  "music_assistant_beta/CHANGELOG.md": "d1e6faefb8ebb53ad5071b8f0bfae7d5e4c37a703e52bce51dbaa3f103d2bef7",
   "music_assistant_beta/README.md": "331e79380dc83640ae6e346287b5d86a6a070d5c703918d40adeaa27d09dd385",
   "music_assistant_dev/README.md": "6fdff503c63c2836671b33bb405ba50b0fdafc3c567bc017e3d7727b82123cba",
-  "music_assistant_nightly/CHANGELOG.md": "143e9fa44ab618980df0f78097167e69ff76d4e89e8040e21b9da4399039beea",
+  "music_assistant_nightly/CHANGELOG.md": "5bc821241d6582ad0521e52a2af1b8ffdb95501cd4de49da242f03845e5abf88",
   "music_assistant_nightly/README.md": "6b02b9b3812a2418f0df2ae3ca4eb37478b957447007714f8808c2482e687435",
   "netease_cloud_music_api/README.md": "50a9e1ed497580d76eabbe9ded83681802711ad9b662ffcae6af6dcda11338c8"
 }
